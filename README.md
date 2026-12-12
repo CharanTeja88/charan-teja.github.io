@@ -33,11 +33,13 @@ I enjoy identifying defects, validating application workflows, and improving sof
 ## 🚀 Featured Projects
 
 ### 1. Amazon Shopping Flow Automation
+https://github.com/CharanTeja88/QA-Automation-Portfolio/tree/main/Selenium-Automation/Amazon-Automation-Framework
 - Automated an online shopping workflow using Java and Selenium WebDriver.
 - Practised login, product search, wishlist, add to cart and order workflows.
 - Technologies: Java, Selenium WebDriver, Maven, Eclipse.
 
 ### 2. ShoppersStack API Testing
+https://github.com/CharanTeja88/QA-Automation-Portfolio/tree/main/API-Testing/ShopperStack-API-Testing
 - Tested application APIs using Postman.
 - Validated login, product search, product listing and product details.
 - Checked HTTP status codes and JSON responses.
