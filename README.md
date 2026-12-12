@@ -44,6 +44,7 @@ I enjoy identifying defects, validating application workflows, and improving sof
 - Technologies: Postman, REST API, JSON.
 
 ### 3. Emalpha & VZY One – Crowd Beta Testing
+https://github.com/CharanTeja88/QA-Automation-Portfolio/tree/main/Manual-Testing/VZY-One
 - Participated in crowd-based beta testing of two applications.
 - Explored application workflows and identified defects.
 - Reported defects with reproducible steps.
